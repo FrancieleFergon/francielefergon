@@ -6,7 +6,7 @@
 
 #
 
-Oi, sou Franciele! Estudo Análise e Desenvolvimento de Sistemas e curto explorar formas de facilitar a rotina usando automações e Inteligência Artificial. Por aqui, vou compartilhando meus projetos e o que venho testando no dia a dia 
+Oi, sou Franciele! Estudo Análise e Desenvolvimento de Sistemas e curto explorar formas de facilitar a rotina usando automações e Inteligência Artificial. Por aqui, vou compartilhando meus projetos e o que venho testando no dia a dia 🌟
 
 #
 
