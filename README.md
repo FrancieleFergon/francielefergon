@@ -61,7 +61,7 @@ Oi, sou Franciele! Estudo Análise e Desenvolvimento de Sistemas e curto explora
     align="left" 
     alt="GitHub Stats" 
     height="200" 
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=FrancieleFergon&layout=compact&custom_title=Linguagens&langs_count=8&bg_color=141321&title_color=B388FF&text_color=E0E0E0&icon_color=00F5D4&border_color=B388FF&ring_color=00F5D4" 
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=FrancieleFergon&layout=compact&custom_title=Linguagens&langs_count=8&bg_color=141321&title_color=B388FF&text_color=E0E0E0&icon_color=00F5D4&border_color=B388FF&ring_color=00F5D4&v=2" 
   />
 </p>
 
